@@ -1,0 +1,21 @@
+--------------------------------------------------------------
+RUN AFTER CLONING
+--------------------------------------------------------------
+1. Clone the repository:
+       git clone https://github.com/harshal-gupta121/fsad-program9.git
+       cd fsad-program9
+
+2. Terminal 1 — Start json-server (mock REST API):
+       cd employee-api
+       npx json-server db.json --port 5000
+   Keep Terminal 1 running.
+   (If prompted to install json-server, press "y" and Enter.)
+
+3. Terminal 2 — Start React front-end:
+       cd fsad-program9/employee-client
+       npm install
+       npm start
+   Expected output: Local: http://localhost:3000
+
+4. Stop either server with Ctrl + C.
+

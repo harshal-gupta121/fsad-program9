@@ -1,0 +1,11 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john.doe@example.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
